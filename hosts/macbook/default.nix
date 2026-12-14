@@ -17,6 +17,7 @@
   environment.systemPackages = [
     (pkgs.callPackage ./english-paper.nix {})
     (pkgs.callPackage ./escrcpy.nix {})
+    (pkgs.callPackage ./lumax.nix {})
   ];
 
   system = {
